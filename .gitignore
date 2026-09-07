@@ -1,0 +1,25 @@
+# Секреты
+.env.local
+.env.*.local
+
+# Сессии Pyrogram — это ключи от аккаунта, в git им не место
+sessions/
+*.session
+*.session-journal
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Данные приложения
+queue.db
+user_stats.json
+
+# IDE
+.idea/
+.vscode/
